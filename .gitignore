@@ -1,0 +1,24 @@
+```
+# Arma 3 SQF project
+*.sqc
+*.sqs
+*.sqm.bak
+*.backup
+
+# Logs
+*.log
+arma3client.log
+arma3server.log
+
+# User profiles and saves
+_profiles/
+*snap.bin
+
+# Workshop content
+!workshopitems/
+workshopitems/
+
+# Mission backup files
+*.sqm.backup
+*.sqm~
+```
