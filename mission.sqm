@@ -4,7 +4,7 @@ class Mission
 	addOns[]=
 	{
 		"A3_Characters_F",
-		"A3_Map_Altis",
+		"chernarus_summer",
 		"A3_Structures_F",
 		"A3_Weapons_F",
 		"A3_Animals_F",
@@ -17,7 +17,7 @@ class Mission
 		"A3_Weapons_F",
 		"A3_Animals_F",
 		"A3_Animals_F",
-		"A3_Map_Altis"
+		"chernarus_summer"
 	};
 	randomSeed=2464332;
 	class Intel
@@ -1018,11 +1018,11 @@ class Intro
 {
 	addOns[]=
 	{
-		"A3_Map_Altis"
+		"chernarus_summer"
 	};
 	addOnsAuto[]=
 	{
-		"A3_Map_Altis"
+		"chernarus_summer"
 	};
 	randomSeed=583675;
 	class Intel
@@ -1040,11 +1040,11 @@ class OutroWin
 {
 	addOns[]=
 	{
-		"A3_Map_Altis"
+		"chernarus_summer"
 	};
 	addOnsAuto[]=
 	{
-		"A3_Map_Altis"
+		"chernarus_summer"
 	};
 	randomSeed=15252066;
 	class Intel
@@ -1062,11 +1062,11 @@ class OutroLoose
 {
 	addOns[]=
 	{
-		"A3_Map_Altis"
+		"chernarus_summer"
 	};
 	addOnsAuto[]=
 	{
-		"A3_Map_Altis"
+		"chernarus_summer"
 	};
 	randomSeed=16647400;
 	class Intel
